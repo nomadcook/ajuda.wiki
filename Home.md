@@ -1,1 +1,6 @@
 [[https://github.com/juwetakeheshi/Ajuda/blob/master/screenshots/IMG_8612.PNG|alt=map]]
+[[https://github.com/juwetakeheshi/Ajuda/blob/master/screenshots/IMG_8613.PNG|alt=map]]
+[[https://github.com/juwetakeheshi/Ajuda/blob/master/screenshots/IMG_8614.PNG|alt=map]]
+[[https://github.com/juwetakeheshi/Ajuda/blob/master/screenshots/IMG_8616.PNG|alt=map]]
+[[https://github.com/juwetakeheshi/Ajuda/blob/master/screenshots/IMG_8617.PNG|alt=map]]
+[[https://github.com/juwetakeheshi/Ajuda/blob/master/screenshots/IMG_8618.PNG|alt=map]]
